@@ -27,3 +27,5 @@ vim.keymap.set("n", "<C-l>", require("smart-splits").move_cursor_right, { desc =
 -- vim.keymap.set("n", "<leader>j", require("smart-splits").swap_buf_down, { desc = "buf down" })
 -- vim.keymap.set("n", "<leader>k", require("smart-splits").swap_buf_up, { desc = "buf up" })
 -- vim.keymap.set("n", "<leader>l", require("smart-splits").swap_buf_right, { desc = "buf right" })
+
+vim.keymap.set("n", "<leader>gm", "<cmd>Gitsigns diffthis main<cr>", { desc = "Diff file against main" })

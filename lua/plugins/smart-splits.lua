@@ -1,6 +1,17 @@
 return {
-    "mrjones2014/smart-splits.nvim",
+    "smart-splits-nvim/smart-splits.nvim",
+    version = "^3.0.0",
     lazy = false,
+    dependencies = {
+        {
+            "adriankarlen/smart-splits-backend-herdr",
+            main = "smart-splits-backend-herdr",
+            opts = {},
+        },
+    },
+    opts = {
+        mux = { backend = "smart-splits-backend-herdr" },
+    },
 }
 
 -- add the following to ~/.config/wezterm/wezterm.lua
